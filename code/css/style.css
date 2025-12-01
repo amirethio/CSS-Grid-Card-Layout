@@ -1,0 +1,134 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+body {
+  box-sizing: border-box;
+}
+
+/* =========================== ALL containers =============================*/
+main {
+  margin-top: 120px;
+}
+.sub-container {
+  flex: 1;
+  min-height: 450px;
+}
+
+.title {
+  margin-top: 120px;
+  color: #f570b5;
+  font-size: 3.5em;
+  margin-bottom: 0.2em;
+  letter-spacing: 5px;
+  font-weight: 900;
+  text-align: center;
+}
+
+.description {
+  padding-left: 8px;
+  color: #f570b5e5;
+  font-size: 1em;
+  line-height: 1.5;
+  max-width: 400px;
+
+  margin: 0 auto;
+}
+
+.read-more-button {
+  background-color: #000000b2;
+  color: #ffffff;
+  border: none;
+  padding: 8px 55px;
+  font-size: 1em;
+  cursor: pointer;
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  margin: 0 auto;
+  margin-top: 20px;
+  z-index: 100000;
+  position: relative;
+}
+
+.read-more-button:hover {
+  background-color: #333333;
+}
+
+/* =========================== container one =============================*/
+
+.container-one {
+  max-width: 1400px;
+  width: 80%;
+  display: flex;
+  min-height: 450px;
+  margin: 0 auto;
+}
+
+.container-one .left-section {
+  background-color: #828282;
+}
+.container-one .svg-container {
+  padding: 0;
+  margin: 0;
+  position: absolute;
+  bottom: -30px;
+  right: -76px;
+}
+
+.container-one .right-section {
+  background-color: #004d2d;
+  position: relative;
+  overflow: hidden;
+}
+
+/* =========================== container 2 =============================*/
+
+.container-two {
+  max-width: 1400px;
+  width: 80%;
+  display: flex;
+  min-height: 450px;
+  margin: 5px auto;
+}
+
+.container-two .right-section {
+  background-color: #828282;
+}
+.container-two .left-section {
+  background-color: #f9a800;
+}
+.container-two .left-section {
+  position: relative;
+  overflow: hidden;
+}
+.container-two .svg-container {
+  padding: 0;
+  margin: 0;
+  position: absolute;
+  bottom: -30px;
+  left: -76px;
+  transform: scaleX(-1);
+}
+
+/* =====================Column 3 ============================== */
+
+.col-three .right-section {
+  background-color: #06359f;
+}
+/* =====================Column 4 ============================== */
+
+.col-four .left-section {
+  background-color: #f8a0ca;
+}
+
+/* ============================== RESPONSIVE DESIGN =================================*/
+@media (max-width: 768px) {
+  .container-one,
+  .container-two {
+    flex-direction: column;
+  }
+  .sub-container {
+    margin-bottom: 5px;
+  }
+}
